@@ -14,5 +14,4 @@ Tools Used
 - NumPy
 - Matplotlib
 - Seaborn
-Dataset
 Credit Card Fraud Detection dataset from Kaggle
